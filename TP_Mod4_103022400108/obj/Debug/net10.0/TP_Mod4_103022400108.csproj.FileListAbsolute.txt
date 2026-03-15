@@ -3,3 +3,13 @@ C:\Users\Ardi setya permana\Documents\Tugas\projek kpl tugas tp\TP_Mod4_10302240
 C:\Users\Ardi setya permana\Documents\Tugas\projek kpl tugas tp\TP_Mod4_103022400108\TP_Mod4_103022400108\obj\Debug\net10.0\TP_Mod4_103022400108.AssemblyInfo.cs
 C:\Users\Ardi setya permana\Documents\Tugas\projek kpl tugas tp\TP_Mod4_103022400108\TP_Mod4_103022400108\obj\Debug\net10.0\TP_Mod4_103022400108.csproj.CoreCompileInputs.cache
 C:\Users\Ardi setya permana\Documents\Tugas\projek kpl tugas tp\TP_Mod4_103022400108\TP_Mod4_103022400108\obj\Debug\net10.0\TP_Mod4_103022400108.sourcelink.json
+C:\Users\Ardi setya permana\Documents\Tugas\projek kpl tugas tp\TP_Mod4_103022400108\TP_Mod4_103022400108\bin\Debug\net10.0\TP_Mod4_103022400108.exe
+C:\Users\Ardi setya permana\Documents\Tugas\projek kpl tugas tp\TP_Mod4_103022400108\TP_Mod4_103022400108\bin\Debug\net10.0\TP_Mod4_103022400108.deps.json
+C:\Users\Ardi setya permana\Documents\Tugas\projek kpl tugas tp\TP_Mod4_103022400108\TP_Mod4_103022400108\bin\Debug\net10.0\TP_Mod4_103022400108.runtimeconfig.json
+C:\Users\Ardi setya permana\Documents\Tugas\projek kpl tugas tp\TP_Mod4_103022400108\TP_Mod4_103022400108\bin\Debug\net10.0\TP_Mod4_103022400108.dll
+C:\Users\Ardi setya permana\Documents\Tugas\projek kpl tugas tp\TP_Mod4_103022400108\TP_Mod4_103022400108\bin\Debug\net10.0\TP_Mod4_103022400108.pdb
+C:\Users\Ardi setya permana\Documents\Tugas\projek kpl tugas tp\TP_Mod4_103022400108\TP_Mod4_103022400108\obj\Debug\net10.0\TP_Mod4_103022400108.dll
+C:\Users\Ardi setya permana\Documents\Tugas\projek kpl tugas tp\TP_Mod4_103022400108\TP_Mod4_103022400108\obj\Debug\net10.0\refint\TP_Mod4_103022400108.dll
+C:\Users\Ardi setya permana\Documents\Tugas\projek kpl tugas tp\TP_Mod4_103022400108\TP_Mod4_103022400108\obj\Debug\net10.0\TP_Mod4_103022400108.pdb
+C:\Users\Ardi setya permana\Documents\Tugas\projek kpl tugas tp\TP_Mod4_103022400108\TP_Mod4_103022400108\obj\Debug\net10.0\TP_Mod4_103022400108.genruntimeconfig.cache
+C:\Users\Ardi setya permana\Documents\Tugas\projek kpl tugas tp\TP_Mod4_103022400108\TP_Mod4_103022400108\obj\Debug\net10.0\ref\TP_Mod4_103022400108.dll
